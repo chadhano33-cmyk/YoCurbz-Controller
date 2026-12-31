@@ -1,0 +1,290 @@
+```css
+/* YO CURBZ - GREEN & BLACK EDITION */
+
+.controller.ds4 {
+    position: relative;
+    background: url(Black_SkinNo_Buttons.png) #00b83f;
+    background-blend-mode: screen;
+    background-repeat: no-repeat;
+    height: 700px;
+    width: 1200px;
+}
+
+/* BRANDING */
+.controller.ds4::after {
+    content: "YoCurbz";
+    position: absolute;
+    top: 115px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #00ff55;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    text-shadow: 0 0 8px #00ff55;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.ds4.disconnected div {
+    display: none;
+}
+
+.ds4 .triggers {
+    width: 598px;
+    height: 90px;
+    position: absolute;
+    left: 299px;
+    top: 38px;
+}
+
+.ds4 .trigger {
+    width: 99px;
+    height: 100%;
+    background: url(Trigger_Pressed.png);
+    opacity: 0;
+}
+
+.ds4 .trigger.left { float: left; }
+.ds4 .trigger.right {
+    float: right;
+    background-position-x: 99px;
+}
+
+.ds4 .bumper {
+    width: 200px;
+    height: 45px;
+    background: #080b09;
+    border: 2px solid #00e64d;
+    border-radius: 8px;
+    opacity: 0;
+}
+
+.ds4 .bumpers {
+    position: absolute;
+    width: 672px;
+    height: 23px;
+    left: 263px;
+    top: 132px;
+}
+
+.ds4 .bumper.pressed {
+    opacity: 1;
+    box-shadow: 0 0 10px #00ff55;
+}
+
+.ds4 .bumper.left { float: left; }
+
+.ds4 .bumper.right {
+    float: right;
+    transform: rotateY(180deg);
+}
+
+.ds4 .touchpad {
+    width: 350px;
+    height: 300px;
+    position: absolute;
+    left: 422px;
+    top: 74px;
+}
+
+.ds4 .touchpad.pressed {
+    background: #111;
+    border: 2px solid #00ff55;
+    border-radius: 15px;
+}
+
+.ds4 .meta {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 546px;
+    bottom: 264px;
+    border-radius: 50%;
+}
+
+.ds4 .meta.pressed {
+    background: #00ff55;
+    box-shadow: 0 0 12px #00ff55;
+}
+
+.ds4 .p0 { background-position: 0 -6px; }
+.ds4 .p1 { background-position: 0 -28px; }
+.ds4 .p2 { background-position: 0 -49px; }
+.ds4 .p3 { background-position: 0 -70px; }
+
+/* START AND SELECT */
+.ds4 .arrows {
+    position: absolute;
+    width: 352px;
+    height: 46px;
+    top: 142px;
+    left: 227px;
+}
+
+.ds4 .back, .ds4 .start {
+    background: #080b09;
+    border: 2px solid #00e64d;
+    width: 26px;
+    height: 43px;
+    border-radius: 8px;
+    opacity: 0;
+}
+
+.ds4 .start {
+    position: absolute;
+    left: 546px;
+    bottom: -30px;
+}
+
+.ds4 .back {
+    position: absolute;
+    left: 170px;
+    bottom: -30px;
+    float: left;
+}
+
+.ds4 .back.pressed, .ds4 .start.pressed {
+    opacity: 1;
+    box-shadow: 0 0 10px #00ff55;
+}
+
+.ds4 .abxy {
+    position: absolute;
+    width: 170px;
+    height: 171px;
+    top: 200px;
+    left: 762px;
+}
+
+/* BLACK FACE BUTTONS */
+.ds4 .button {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    background: #080808;
+    border: 3px solid #00e64d;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+.ds4 .button.pressed {
+    background: #00e64d;
+    border-color: #080808;
+    box-shadow: 0 0 12px #00ff55;
+}
+
+.ds4 .a {
+    bottom: 0;
+    left: 58px;
+}
+
+.ds4 .b {
+    top: 57px;
+    right: -3px;
+}
+
+.ds4 .x {
+    top: 57px;
+}
+
+.ds4 .y {
+    left: 58px;
+    bottom: 119px;
+}
+
+/* ANALOG STICKS */
+.ds4 .sticks {
+    position: absolute;
+    width: 364px;
+    height: 105px;
+    top: 348px;
+    left: 422px;
+}
+
+.ds4 .stick {
+    position: absolute;
+    background: #080808;
+    border: 4px solid #00e64d;
+    border-radius: 50%;
+    height: 94px;
+    width: 94px;
+    box-sizing: border-box;
+}
+
+.ds4 .stick.pressed.left,
+.ds4 .stick.pressed.right {
+    background: #00e64d;
+    border-color: #080808;
+    box-shadow: 0 0 12px #00ff55;
+}
+
+.ds4 .stick.left {
+    top: 0;
+    left: 0;
+}
+
+.ds4 .stick.right {
+    top: calc(100% - 105px);
+    left: calc(100% - 105px);
+}
+
+/* BLACK D-PAD */
+.ds4 .dpad {
+    position: absolute;
+    width: 125px;
+    height: 126px;
+    top: 220px;
+    left: 286px;
+}
+
+.ds4 .face {
+    background: #080808;
+    border: 2px solid #00e64d;
+    position: absolute;
+    box-sizing: border-box;
+}
+
+.ds4 .face.up, .ds4 .face.down {
+    width: 37px;
+    height: 52px;
+}
+
+.ds4 .face.left, .ds4 .face.right {
+    width: 52px;
+    height: 40px;
+}
+
+.ds4 .face.up {
+    left: 44px;
+    top: 0;
+}
+
+.ds4 .face.down {
+    left: 44px;
+    bottom: 0;
+}
+
+.ds4 .face.left {
+    top: 45px;
+    left: 0;
+}
+
+.ds4 .face.right {
+    top: 45px;
+    right: 0;
+}
+
+.ds4 .face.pressed {
+    background: #00e64d;
+    box-shadow: 0 0 10px #00ff55;
+}
+
+/* HALF CONTROLLER */
+.ds4.half {
+    margin-top: -300px;
+}
+
+/* END YO CURBZ SKIN */
+```
